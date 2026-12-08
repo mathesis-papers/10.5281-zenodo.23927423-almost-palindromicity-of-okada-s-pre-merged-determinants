@@ -1,0 +1,36 @@
+{
+  "archive_bytes": 19398,
+  "archive_sha256": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v3/manuscript/okada-premerged-v3/README.md": {
+      "archive_path": "okada-premerged-v3/README.md",
+      "bytes": 4818,
+      "sha256": "bd6988eb464ebad091d1f4b825f9bcd047370bbf9b9bf5e75643452124330936"
+    },
+    "versions/v3/manuscript/okada-premerged-v3/checked-results.json": {
+      "archive_path": "okada-premerged-v3/checked-results.json",
+      "bytes": 6128,
+      "sha256": "8d6c08c7922a9c48510e1cb96fbb8eb8bb3acd26cf82a197505ea2bc18652fa6"
+    },
+    "versions/v3/manuscript/okada-premerged-v3/metadata.json": {
+      "archive_path": "okada-premerged-v3/metadata.json",
+      "bytes": 2150,
+      "sha256": "3fa18cc77f90ba730f036256e506eb47c348722266ad89caac8bc75d6bd02e9d"
+    },
+    "versions/v3/manuscript/okada-premerged-v3/note.tex": {
+      "archive_path": "okada-premerged-v3/note.tex",
+      "bytes": 26750,
+      "sha256": "d811b5724986db4b7ed6c06704658706922695318f7b1e390fec96100efa7c1b"
+    },
+    "versions/v3/manuscript/okada-premerged-v3/verify.py": {
+      "archive_path": "okada-premerged-v3/verify.py",
+      "bytes": 16805,
+      "sha256": "89196aac4cc009dec0f92b2a605e02a3af222e81abd886c3c95ac941d132b2cc"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 3
+}
