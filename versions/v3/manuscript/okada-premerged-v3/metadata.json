@@ -1,0 +1,23 @@
+{
+  "id": "okada-2020-premerged-determinant-nonpalindromic",
+  "revision": 3,
+  "problem_ids": [
+    "okada-2020-premerged-determinant-nonpalindromic"
+  ],
+  "topic": "Okada's Conjectures 9.63, 9.64 and 9.66, arXiv:2003.02112v2, Section 9.8.3",
+  "title": "Almost palindromicity of Okada's pre-merged determinants",
+  "creators": [
+    {
+      "name": "Ma, Haobo",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Zhang, Wenlin",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Conjectures 9.63, 9.64 and 9.66 in Section 9.8.3, pp. 96–97, of Okada's arXiv:2003.02112v2 concern almost palindromicity of pre-merged Gaussian determinants. For fitting natural tuples with unit weights and any constant positive integral base shift, the zero-degree-shift determinant is not almost palindromic at width at least three. At width two it is almost palindromic exactly when the smaller tuple gap is one, giving the non-almost-palindromic proportion (lambda-2)(lambda-3)/(lambda(lambda+1)) for lambda>=2. At width at least three and every degree shift 0<=e<=G, almost palindromicity holds exactly when 2e=G. The all-shift characterization and interior-coefficient argument are due to So Okada.",
+  "summary": "Complete written proofs cover endpoint coefficients, width-two classification and exact counts, arbitrary-width counts, constant-base-shift extensions, constant-weight nonpalindromicity, the family extending Example 9.65, reciprocity and every admissible degree shift of Conjecture 9.66. The pinned Lean declaration result proves the unit-base-shift, unit-weight, zero-degree-shift non-almost-palindromicity at width at least three, with low_end and high_end giving its endpoint formulas. Exact finite checks include 75,981 full-shift cases and 64,508 half-shift coefficient comparisons; these overlapping ranges are reported separately.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/4a7117cee792c7d5598d7f4770577d557fb45137/D5/S3/Combinatorics/GaussianQuotient/OkadaPreMergedNonPalindromic.lean"
+}

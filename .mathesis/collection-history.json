@@ -16,6 +16,12 @@
     "versions/v2/paper.json": "20d60a104fdfb07054ec58a31e0d30d9a71eb3447cc39ab2d6d79d11251d8da2",
     "versions/v2/paper.pdf": "bee9c2388a14ba0ccfefe584385b3800a103614186e94567a2ffd8111443069e",
     "versions/v2/source.archive": "da99d1f3682c59285a8d9f3e47f664b8a5f844ae5c45da303328e3fef6f4ffa0",
+    "versions/v3/.mathesis/manuscript-members.json": "e4de414dc93f1f61b27f36d393bf4d503c1cfd439e9f0a81cfdb629c27731436",
+    "versions/v3/manuscript/okada-premerged-v3/README.md": "bd6988eb464ebad091d1f4b825f9bcd047370bbf9b9bf5e75643452124330936",
+    "versions/v3/manuscript/okada-premerged-v3/checked-results.json": "8d6c08c7922a9c48510e1cb96fbb8eb8bb3acd26cf82a197505ea2bc18652fa6",
+    "versions/v3/manuscript/okada-premerged-v3/metadata.json": "3fa18cc77f90ba730f036256e506eb47c348722266ad89caac8bc75d6bd02e9d",
+    "versions/v3/manuscript/okada-premerged-v3/note.tex": "d811b5724986db4b7ed6c06704658706922695318f7b1e390fec96100efa7c1b",
+    "versions/v3/manuscript/okada-premerged-v3/verify.py": "89196aac4cc009dec0f92b2a605e02a3af222e81abd886c3c95ac941d132b2cc",
     "versions/v3/publication/paper.json": "0998c2f2adf84e1c7b8e3928442ff628766f27408f354d1b7c8c11832e513685",
     "versions/v3/publication/paper.pdf": "a2a1b1a6d3aaeefd7a6909a2b7027c0a03287d1b328a447453bf74bc9ce9fb9e",
     "versions/v3/publication/source.archive": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96"
